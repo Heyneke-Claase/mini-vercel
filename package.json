@@ -1,0 +1,14 @@
+{
+  "name": "mini-vercel",
+  "version": "1.0.0",
+  "description": "A simplified Vercel-like deployment system for Raspberry Pi",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2"
+  }
+}
